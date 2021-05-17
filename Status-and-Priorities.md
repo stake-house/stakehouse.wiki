@@ -7,3 +7,4 @@ Current status/owners for in-progress work:
 
 Additional priorities not yet in-flight:
  - Validator Quick-Sync Service
+ - Host visualization for Eth2 Client distribution
