@@ -9,4 +9,4 @@ Additional priorities not yet in-flight:
  - Validator Quick-Sync Service
  - Host visualization for Eth2 Client distribution
 
-**Last updated May 17, 2021**
+*Last updated May 17, 2021*
