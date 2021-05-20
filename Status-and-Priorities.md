@@ -9,4 +9,7 @@ Additional priorities not yet in-flight:
  - Validator Quick-Sync Service
  - Host visualization for Eth2 Client distribution
 
+Project idea list:
+ - Public GitHub of bug disclosures/past incidents in all clients
+
 *Last updated May 17, 2021*
