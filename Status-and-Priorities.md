@@ -11,5 +11,6 @@ Additional priorities not yet in-flight:
 
 Project idea list:
  - Public GitHub of bug disclosures/past incidents in all clients
+ - A simple tool to help anyone configure and start using key-based authentication for SSH
 
 *Last updated May 20, 2021*
