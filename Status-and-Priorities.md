@@ -3,7 +3,7 @@ Current status/owners for in-progress work:
  - ETH2 Validator Wizard, Wagyu Installer, Back-End Eth Docker Tool - **RemyRoy**
  - Wagyu Start/Stop Button - **Grasponcrypto**
  - Reddit POAP bot - **Bad_Investment**
- - Stop/Start All Buttons and Wagyu Testing - **Ramirond**
+ - Stop/Start All Buttons and Wagyu Testing - **RamiRond**
  - K8s integration -- **Ching-Yi**
  - Unified interface for back-end -- **Butta**
  - Wagyu status indicators -- **Sean**
