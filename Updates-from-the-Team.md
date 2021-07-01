@@ -1,3 +1,5 @@
+*Last updated June 30, 2021*
+
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
 |UI Keygen Tool|Colfax, Sam (testing)|Made some progress on UI tweaks|Goal is to have shareable video demo soon, then have detailed UX review, then look to testing/auditing|
@@ -8,8 +10,7 @@
 |Eth2xk8s|Ching-Yi|Tested the latest build of all clients and bumped the versions|Currently working on supporting persistent volumes, and redesigning some help configuration and data migration|
 |Utility Scripts Repo|Colfax|Starting w/ NFT Distribution Script|Looking to get general utility script Repo set up for people to share their scripts with the community |
 
-
-Current status/owners for in-progress work:
+Previous Statuses:
  - Keygen tool - **Colfax**
  - ETH2 Validator Wizard, Wagyu Installer, Back-End Eth Docker Tool - **RemyRoy**
  - Wagyu Start/Stop Button - **Grasponcrypto**
@@ -28,4 +29,3 @@ Project idea list:
  - Public GitHub of bug disclosures/past incidents in all clients
  - A simple tool to help anyone configure and start using key-based authentication for SSH
 
-*Last updated June 20, 2021*
