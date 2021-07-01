@@ -1,3 +1,7 @@
+|Project Name|Collaborators|Updates to Share|Looking Forward|
+|---|---|---|---|
+|UI Keygen Tool|Colfax, Sam (testing)|Made some progress on UI tweaks|Goal is to have shareable video demo soon, then have detailed UX review, then look to testing/auditing|
+
 Current status/owners for in-progress work:
  - Keygen tool - **Colfax**
  - ETH2 Validator Wizard, Wagyu Installer, Back-End Eth Docker Tool - **RemyRoy**
