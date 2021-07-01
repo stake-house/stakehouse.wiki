@@ -6,7 +6,7 @@
 |Wagyu Installer|Remy Roy|Have been working on EthDocker integration, hit a few roadblocks w/ integration. Also working on GitCoin/EthStaker-related items|Looking to complete Eth Docker integration in the next few weeks|
 |Start/Stop Button|Grasponcrypto, RamiRond|Have been doing family stuff past few weeks. Could check with RamiRond to see what he has done for start/stop buttons|Work in progress pull request|
 |Goerli Eth Bot|Colfax|No updates yet|Get it working on relevant Discord|
-|Avado/dAppnode Multi-Client Support|Colfax|Something we’re just getting started looking into|Initial exploration|
+|Avado/DAppNode Multi-Client Support|Colfax|Something we’re just getting started looking into|Initial exploration|
 |Eth2xk8s|Ching-Yi|Tested the latest build of all clients and bumped the versions|Currently working on supporting persistent volumes, and redesigning some help configuration and data migration|
 |Utility Scripts Repo|Colfax|Starting w/ NFT Distribution Script|Looking to get general utility script Repo set up for people to share their scripts with the community |
 
