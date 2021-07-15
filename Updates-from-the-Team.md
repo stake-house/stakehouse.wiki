@@ -1,4 +1,4 @@
-*July 14, 2021*
+*July 14, 2021 (Current)*
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
