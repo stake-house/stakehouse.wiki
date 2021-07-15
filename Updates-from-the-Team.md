@@ -1,4 +1,18 @@
-*Last updated June 30, 2021*
+*July 14, 2021*
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|
+|---|---|---|---|
+|UI Keygen Tool|Colfax, Sam (testing)|Working on loading state, sent out to others for UX feedback, created additional issues on things that need work (on GitHub)|Host wider UX review. Could post request for support on EthStaker
+|
+|Wagyu Installer|Remy Roy|Have been working on EthDocker integration, hit a few roadblocks w/ integration. Also working on GitCoin/EthStaker-related items|Looking to complete Eth Docker integration in the next few weeks|
+|Start/Stop Button|Grasponcrypto, RamiRond|Colfax worked with RamiRond, merged Start/Stop button into Wagyu installer|Complete|
+|Goerli Eth Bot|Colfax|Made existing EthStaker Goerli Eth bot generic, on StakeHouse GitHub|Complete|
+|Avado/DAppNode Multi-Client Support|Colfax|Ongoing conversation about what needs there will be, nothing specific to report. Check in with Colfax if interested in supporting|Initial exploration|
+|Eth2xk8s|Ching-Yi|Tested the latest build of all clients and bumped the versions|Currently working on supporting persistent volumes, and redesigning some help configuration and data migration|
+|Utility Scripts Repo|Colfax|Starting w/ NFT Distribution Script|Looking to get general utility script Repo set up for people to share their scripts with the community |
+|EthStaker Support|RemyRoy|Wrote guide on alerting with Prometheus for people that need to monitor their disk space. EthStaker moderator!|N/A|
+
+*June 30, 2021*
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
@@ -9,6 +23,8 @@
 |Avado/DAppNode Multi-Client Support|Colfax|Something we’re just getting started looking into|Initial exploration|
 |Eth2xk8s|Ching-Yi|Tested the latest build of all clients and bumped the versions|Currently working on supporting persistent volumes, and redesigning some help configuration and data migration|
 |Utility Scripts Repo|Colfax|Starting w/ NFT Distribution Script|Looking to get general utility script Repo set up for people to share their scripts with the community |
+
+*Previous notes below (outdated)*
 
 Previous Statuses:
  - Keygen tool - **Colfax**
