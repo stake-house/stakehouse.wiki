@@ -3,7 +3,6 @@
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
 |UI Keygen Tool|Colfax, Sam (testing)|Working on loading state, sent out to others for UX feedback, created additional issues on things that need work (on GitHub)|Host wider UX review. Could post request for support on EthStaker
-|
 |Wagyu Installer|Remy Roy|Have been working on EthDocker integration, hit a few roadblocks w/ integration. Also working on GitCoin/EthStaker-related items|Looking to complete Eth Docker integration in the next few weeks|
 |Start/Stop Button|Grasponcrypto, RamiRond|Colfax worked with RamiRond, merged Start/Stop button into Wagyu installer|Complete|
 |Goerli Eth Bot|Colfax|Made existing EthStaker Goerli Eth bot generic, on StakeHouse GitHub|Complete|
