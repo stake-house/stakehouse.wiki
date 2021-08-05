@@ -8,7 +8,7 @@
 |Wagyu Key Gen|Colfax, Remy, Butta|Mostly feature complete|Progress bar, UX review, user testing|
 |Avado/DAppNode|Lanski|Fully working for Prysm|Primary hurdle is client UIs, key generation, ongoing discussions with client teams|
 |Node Factory/Chain Guardian|Marin|Single client testing underway on testnets|More testing of multi-client support on testnets, metrics, adding fallback of beacon nodes|
-|Stereum||Remote install working for multiple clients|Will join for future call|
+|Stereum|stefa2k, daGscheid|Remote install working for multiple clients|Will join for future call|
 
 *July 14, 2021*
 
