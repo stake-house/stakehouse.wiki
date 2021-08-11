@@ -4,7 +4,7 @@
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
-|Avado/DAppNode|Lanski, et al|Fully working for Prysm|Primary hurdle is client UIs, key generation, ongoing discussions with client teams|
+|DAppNode/Avado|Lanski, et al|Fully working for Prysm|Primary hurdle is client UIs, key generation, ongoing discussions with client teams|
 |Wagyu Installer|Colfax, Remy, Butta|EthDocker integration in progress|Outlining more granular roadmap of remaining steps, key importing, UX review and iterations|
 |Wagyu Key Gen|Colfax, Remy, Butta|Mostly feature complete|Progress bar, UX review, user testing|
 |Node Factory/Chain Guardian|Marin, et al|Single client testing underway on testnets|More testing of multi-client support on testnets, metrics, adding fallback of beacon nodes|
