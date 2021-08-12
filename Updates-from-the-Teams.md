@@ -1,17 +1,20 @@
-*July 28th, 2021 (current)*
+*August 11, 2021 (current)*
 
 ##### Multi-Client GUIs
 
-*August 11, 2021*
-
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
-|UI Keygen Tool|Colfax, Rhythmic, The Squanch, others|Rhythmic created progress bar, network selector clarification added to UI, new UX Feedback, close to finish line!|Additional UX review, testing and tweaks, add support for non-Linux OS, make app production-ready, handle installing missing dependencies, additional language requirements and clarity for education, more testing on testnets and audits|
+|UI Keygen Tool|Colfax, Rhythnic, The Squanch, others|Rhythnic created progress bar, network selector clarification added to UI, new UX Feedback, close to finish line!|Additional UX review, testing and tweaks, add support for non-Linux OS, make app production-ready, handle installing missing dependencies, additional language requirements and clarity for education, more testing on testnets and audits|
 |Wagyu Installer|Remy Roy, Colfax, Jay, Butta|Jay joined, helping with the audit of React. Created many actional items to improve architecture and collaboration. Jay working on restructuring and dev tools|Continued UI framework/tool re-evaluation, redesigning system check/status, migrate backend to use EthDocker, supporting upgrading client software in UI, allowing import of validator keys, easy and safe client switching|
 |ChainGuardian|Belma|Supporting weak subjectivity states, keeping up to date with latest versions of clients|Will be working on further testing, client version updates, etc. |
 |dAppnode |Lanski|Working on standardizing across clients to open the way for anyone to develop a UI|Options for adding UI for all 4 clients… Waiting for UI implementations on eth2 clients, using standard API to connect UI to any client, use remote signer with UI attached, use Prysm validator client with other beacon nodes|
 |Stereum||Have GUI, but no client switching yet|Will be joining next call on August 25, will do overview of Stereum then|
 
+#### General Projects
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|
+|---|---|---|---|
+|Validator Monitoring Guide & Demo|Remy|[Guide](https://github.com/remyroy/ethstaker/blob/main/monitoring.md) and [demo video](https://www.youtube.com/watch?v=Jkvyd8k_R9Y&ab_channel=remyroyster)|
 
 *July 28, 2021*
 
