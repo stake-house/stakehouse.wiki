@@ -10,13 +10,13 @@
 |dAppnode |Lanski|Working on standardizing across clients to open the way for anyone to develop a UI|Options for adding UI for all 4 clients… Waiting for UI implementations on eth2 clients, using standard API to connect UI to any client, use remote signer with UI attached, use Prysm validator client with other beacon nodes|
 |Stereum||Have GUI, but no client switching yet|Will be joining next call on August 25, will do overview of Stereum then|
 
-#### General Projects
+## General Projects
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
 |Validator Monitoring Guide & Demo|Remy|[Guide](https://github.com/remyroy/ethstaker/blob/main/monitoring.md) and [demo video](https://www.youtube.com/watch?v=Jkvyd8k_R9Y&ab_channel=remyroyster)|
 
-### July 28, 2021
+# July 28, 2021
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
@@ -26,7 +26,7 @@
 |Node Factory/Chain Guardian|Marin, et al|Single client testing underway on testnets|More testing of multi-client support on testnets, metrics, adding fallback of beacon nodes|
 |Stereum|stefa2k, daGscheid|Remote install working for multiple clients|Will join for future call|
 
-### July 14, 2021
+# July 14, 2021
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
@@ -39,7 +39,7 @@
 |Utility Scripts Repo|Colfax|Starting w/ NFT Distribution Script|Looking to get general utility script Repo set up for people to share their scripts with the community |
 |EthStaker Support|RemyRoy|Wrote guide on alerting with Prometheus for people that need to monitor their disk space. EthStaker moderator!|N/A|
 
-### June 30, 2021
+# June 30, 2021
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
@@ -51,7 +51,7 @@
 |Eth2xk8s|Ching-Yi|Tested the latest build of all clients and bumped the versions|Currently working on supporting persistent volumes, and redesigning some help configuration and data migration|
 |Utility Scripts Repo|Colfax|Starting w/ NFT Distribution Script|Looking to get general utility script Repo set up for people to share their scripts with the community |
 
-### Previous notes below (outdated)
+# Previous notes below (outdated)
 
 Previous Statuses:
  - Keygen tool - **Colfax**
