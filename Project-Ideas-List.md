@@ -10,3 +10,4 @@ Project idea list:
  - Alerts on client updates (and maybe even automated client updates)
  - More effort into video/written guides for body of knowledge about important topics for staking (regenerating keystore, etc.)... would be reassuring to users
  - Discussion/planning about how to implement withdrawals… will this be on keygen UI, staking UI, etc.
+ - Open source shared design system / component library for any open source ethereum projects that require a front end
