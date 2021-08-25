@@ -1,4 +1,21 @@
-# August 11, 2021 (current)
+# August 25, 2021
+## Multi-Client GUIs
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|
+|---|---|---|---|
+|UI Keygen Tool|Colfax, Rhythnic, The Squanch, others|Close to finish line!Close to finish line! Finished UX Review and made updates based on feedback from testing users. Had planning session to automatically bundle all dependencies alongside the application. Revamped contributor section (thanks Mike), and continued tweaking UI|<ul><li>Additional UX review</li><li>testing and tweaks</li><li>add support for non-Linux OS</li><li>make app production-ready</li><li>handle installing missing dependencies</li><li>additional language requirements and clarity for education</li><li>more testing on testnets and audits</li></ul>|
+|Wagyu Installer|Remy Roy, Colfax, Jay, Butta|Jay joined, helping with the audit of React. Created many actional items to improve architecture and collaboration. Jay working on restructuring and dev tools|<ul><li>Continued UI framework/tool re-evaluation</li><li>redesigning system check/status</li><li>migrate backend to use EthDocker</li><li>supporting upgrading client software in UI</li><li>allowing import of validator keys</li><li>easy and safe client switching</li></ul>|
+|ChainGuardian|Belma|<ul><li>Supporting weak subjectivity states</li><li>keeping up to date with latest versions of clients</li></ul>|Will be working on further testing, client version updates, etc. |
+|dAppnode |Lanski|Working on standardizing across clients to open the way for anyone to develop a UI|Options for adding UI for all 4 clients… Waiting for UI implementations on eth2 clients, using standard API to connect UI to any client, use remote signer with UI attached, use Prysm validator client with other beacon nodes|
+|Stereum||Have GUI, but no client switching yet|Will be joining next call on August 25, will do overview of Stereum then|
+
+## General Projects
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|
+|---|---|---|---|
+|Validator Monitoring Guide & Demo|Remy|[Guide](https://github.com/remyroy/ethstaker/blob/main/monitoring.md) and [demo video](https://www.youtube.com/watch?v=Jkvyd8k_R9Y&ab_channel=remyroyster)|
+
+# August 11, 2021
 
 ## Multi-Client GUIs
 
