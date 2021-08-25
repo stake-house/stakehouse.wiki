@@ -1,4 +1,4 @@
-# August 25, 2021
+# August 25, 2021 (Current)
 ## Multi-Client GUIs
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
