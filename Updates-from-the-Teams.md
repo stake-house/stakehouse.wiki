@@ -8,13 +8,14 @@
 |ChainGuardian|Belma|<ul><li>Supporting weak subjectivity states</li><li>keeping up to date with latest versions of clients</li></ul>|Will be working on further testing, client version updates, etc. |
 |dAppnode |Lanski|Working on standardizing across clients to open the way for anyone to develop a UI|Options for adding UI for all 4 clients… Waiting for UI implementations on eth2 clients, using standard API to connect UI to any client, use remote signer with UI attached, use Prysm validator client with other beacon nodes|
 |Stereum||<ul><li>Fully featured, able to be used on Mainnet now!</li><li>Recently disabled the Pyrmont Testnet and included support for Cent OS|<ul><li>Mobile App (under heavy development) - looking to release in a few weeks</li><li>Config import/export of keys</li><li>Local Block Explorer, peer status, sync status, etc.</li><li>Would like to also work on client switching (would have to re-install to switch right now)|
-|SSV|Alon|<ul><li>Launched Testnet about 1 month ago, it is working fairly well</li><li>Have identified a few fixes to implement</li><li>Have some independent operators and staking services participating</li><li>Have been releasing 1 - 2 versions per week||
+
 
 ## General Projects
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
 |---|---|---|---|
 |Validator Monitoring Guide & Demo|Remy|[Guide](https://github.com/remyroy/ethstaker/blob/main/monitoring.md) and [demo video](https://www.youtube.com/watch?v=Jkvyd8k_R9Y&ab_channel=remyroyster)Have been tweaking guides, will shortly release another video on alerting|
+|SSV|Alon|<ul><li>Launched Testnet about 1 month ago, it is working fairly well</li><li>Have identified a few fixes to implement</li><li>Have some independent operators and staking services participating</li><li>Have been releasing 1 - 2 versions per week||
 
 # August 11, 2021
 
