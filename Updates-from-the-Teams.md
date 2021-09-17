@@ -1,4 +1,23 @@
-# August 25, 2021 (Current)
+# September 14, 2021 (Current)
+## Multi-Client GUIs
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|Community Help Needed|
+|---|---|---|---|---|
+|UI Keygen Tool|Colfax, Rhythnic, The Squanch, others|<ul><li>Releasing a alpha executable in an s3 bucket!</li><li>Supports Mac & Linux.</li><li>POAP available for testers.</li><li>Mainnet is disabled and not recommended.</li><li>Demo today|<ul><li>Working on optimizations & a download site</li><li>Windows release, security audits|<ul><li>Issues listed on github</li><li>Download the executable & fill out the google form to provide feedback!|
+|Wagyu Installer|Remy Roy, Colfax, Jay, Butta|<ul><li>Soon work will ramp up on the UI</li><li>focusing on the KeyGen tool. |<ul><li>Continued UI framework/tool re-evaluation</li><li>Redesigning system check/status</li><li>Migrating backend to use EthDocker</li><li>Supporting upgrading client software in UI</li><li>Allowing import of validator keys</li><li>Easy and safe client switching|
+|ChainGuardian|Belma|<ul><li>Supporting weak subjectivity states</li><li>Keeping up to date with latest versions of clients|Will be working on further testing, client version updates, etc.|
+|dAppnode|Lanski|Working on standardizing across clients to open the way for anyone to develop a UI|<ul><li>Options for adding UI for all 4 clients… </li><li>Waiting for UI implementations on eth2 clients</li><li>Using standard API to connect UI to any client</li><li>Use remote signer with UI attached</li><li>Use Prysm validator client with other beacon nodes|
+|Stereum|Stefan, David|<ul><li>Updated to support Cent OS</li><li>Added SSV testnet support, lighthouse is the only beaconchain right now</li><li>New syncing integration brings sync time down.|<ul><li>Security audit by outside company</li><li>Mobile app (grafana updates & notifications)|Download stereum launcher and provide feedback to the team.|
+
+## General Projects
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|
+|---|---|---|---|
+|Validator Monitoring Guide & Demo|Remy|<ul><li>Working on eth-docker integration</li><li>Guide and demo videoHave been tweaking guides</li><li>Will shortly release another video on alerting||
+|SSV|Alon|<ul><li>Stabilizing the code is the focus</li><li>Launched Testnet about 1 month ago, it is working fairly well</li><li>Learning new information on scaling</li><li>Continued testing needed|<ul><li>Ability to propose blocks</li><li>Slacking protection DB|
+|eth-docker|Yorick|<ul><li>Supports teku rapid sync</li><li>All 4 execution clients are supported</li><li>Only 5 beaconchain clients currently</li><li>Grandine is not currently supported.||
+
+# August 25, 2021
 ## Multi-Client GUIs
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|
