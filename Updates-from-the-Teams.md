@@ -11,6 +11,7 @@
 |Project Name|Collaborators|Updates to Share|Looking Forward|Community Help Needed|
 |---|---|---|---|---|
 |Validator Monitoring Guide & Demo|Remy|<ul><li>Working on eth-docker integration for Wagyu installer Guide for monitoring and alerting is pretty much done!</li><li>Ethereum Cat Herders also had a call about monitoring - check it out|||
+|SSV|Alon|Working on incentivized testnet! See Medium article||See Medium article to participate in incentivized testnet|
 
 ## Other updates:
 * Teku web UI - reach out to Suburban Dad if you would like to help support this work (on EthStaker Discord)
