@@ -1,4 +1,33 @@
-# September 14, 2021 (Current)
+# September 29, 2021 (Current)
+## Multi-Client GUIs
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|Community Help Needed|
+|---|---|---|---|---|
+|UI Keygen Tool|Colfax, Rhythnic, The Squanch, others|<ul><li>Launched first version last week! Currently is hosted on wagyu.gg</li><li>Already have gotten lots of good feedback from edge cases|Next up is audit and mainnet launch|Please test out Wagyu and share feedback (POAP for meaningful feedback!)|
+|Wagyu Installer|Remy Roy, Colfax, Jay, Butta|<ul><li>Ramping up now that keygen is shipped</li><li>Spent time determining minimum key features (eth1 node, eth2 node, etc.).|<ul><li>Looking at support for things like automatic updates, and some monitoring for things like number of peers, etc.</li><li>Designing API that will connect front end to back end</li><li>Right now front end and back end node infrastructure is tightly coupled, want to have generic UI ||
+
+## General Projects
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|Community Help Needed|
+|---|---|---|---|---|
+|Validator Monitoring Guide & Demo|Remy|<ul><li>Working on eth-docker integration for Wagyu installer Guide for monitoring and alerting is pretty much done!</li><li>Ethereum Cat Herders also had a call about monitoring - check it out|||
+
+## Other updates:
+* Teku web UI - reach out to Suburban Dad if you would like to help support this work (on EthStaker Discord)
+## Client Diversity Discussion with Superphiz:
+* Choice design of beacon chain - designed to be set up as a protocol rather than a single-client system
+* Many of the other common chains have just 1 implementation, which defines how the chain works. The protocol is hardened with multiple clients. Originally had around 9, went down to 4, and is now back to 5ish
+* Ideally each of the clients would have a similar amount of client-share. If one client doesn't follow the spec or encounters something not yet written into the spec, and the client drops out of consensus, then only fall to 80 or 75% of network and continue finalizing. 
+* If 1 client holds majority share of network and that client drops out, the chain could stop finalizing or it could fork. 
+* As a community, need to actively work on diversifying client share. Network needs a more balanced distribution of clients. 
+* We should be working on switching people from Prysm to something else like Nimbus, Lodestar, etc. Likely will be hurdles in the future, and need to be sure that the client with a fault doesn't tave the entire network with it. 
+* Really need to be careful about getting into client "tribalism." The role of the operator is to run the client that the network needs. Right now, the network needs you to run something like Nimbus. 
+* Prysm just published a statement about client diversity too!
+* Superphiz created a new post in EthStaker to start tracking client diversity. 
+* New development in client diversity - Michael Sproul's fingerprinting. Developed a technique for identifying clients based on block proposals. Originally wanted to catalog network by client type and offer poaps to client switchers, though we're getting a little pushback right now about identifying clients by validators. 
+* Still encouraging people to change clients for diversity. 
+
+# September 14, 2021
 ## Multi-Client GUIs
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|Community Help Needed|
