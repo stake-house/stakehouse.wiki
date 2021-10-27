@@ -1,4 +1,22 @@
-# September 29, 2021 (Current)
+# October 13, 2021 (Current)
+## Multi-Client GUIs
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|Community Help Needed|
+|---|---|---|---|---|
+|UI Keygen Tool|Colfax, Rhythnic, The Squanch, others|<ul><li>Thank you to everyone who tested the tool. </li><li>Reviewing list of critical updates before audit. </li><li>Designing the POAP now. Testing is still available. </li><li>Feedback would be great.|<ul><li>Next up is audit and mainnet launch and review of testing feedback|Please test out Wagyu and share feedback (POAP for meaningful feedback!)|
+|Wagyu Installer|Remy Roy, Colfax, Jay, Butta|<ul><li>Ramping up now that keygen is shipped. Spent time determining minimum key features (eth1 node, eth2 node, etc.).</li><li>Working with EF on a grant to continue work.|<ul><li>Looking at support for things like automatic updates, and some monitoring for things like number of peers, etc. </li><li>Designing API that will connect front end to back end. </li><li>Right now front end and back end node infrastructure is tightly coupled, want to have generic UI ||
+|ChainGuardian|Belma|<ul><li>Supporting weak subjectivity states </li><li>Keeping up to date with latest versions of clients|Will be working on further testing, client version updates, etc.||
+|dAppnode|Lanski|Working on standardizing across clients to open the way for anyone to develop a UI|Options for adding UI for all 4 clients… Waiting for UI implementations on eth2 clients, using standard API to connect UI to any client, use remote signer with UI attached, use Prysm validator client with other beacon nodes||
+|Stereum|Stefan, David|<ul><li>Published the security audit report on their website</li><li>Explains the vulnerabilities</li><li>Fixed most of the urgent issues, rolling out non-urgent issues in upcoming releases.</li><li>New feature to export config of validator clients to import to another service</li><li>Migration is a bit easier, can back up your server</li><li>BE CAREFUL of slashing.|<ul><li>Security audit by outside company</li><li>Mobile app (grafana updates & notifications)|Download stereum launcher and provide feedback to the team.|
+
+## General Projects
+
+|Project Name|Collaborators|Updates to Share|Looking Forward|Community Help Needed|
+|---|---|---|---|---|
+|SSV|Alon|<ul><li>2200 validators in the testnet. Only 100 are from blox, the rest are from the community. </li><li>Growth showed issues with scalability & stability. This is the focus of the teams right now.</li><li>Around 120 operators with about 100 verified. 15 from dappnode</li><li>Looking forward to tesnet for stress testing. Pushed back a bit, focusing on stability. </li><li>EF is working on formal spec for SSV</li><li>Working with Stereum to integrate SSV</li><li>Look out for updates on Discord!|<ul><li>First offline event coming up on the 19th, day before Liscon</li><li>Fireside chat with lido, foundry, dappnode etc.</li><li>Talk about the future of staking.|Participate in incentivized testnet! See medium article|
+|eth-docker|Yorick|<ul><li>Supports teku rapid sync.</li><li>All 4 execution clients are supported.</li><li>Only 5 beaconchain clients currently</li><li>Grandine is not currently supported. |||
+
+# September 29, 2021
 ## Multi-Client GUIs
 
 |Project Name|Collaborators|Updates to Share|Looking Forward|Community Help Needed|
